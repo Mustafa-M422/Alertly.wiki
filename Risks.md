@@ -1,5 +1,3 @@
-# Risks
-
 This section identifies the main technical, usability, and design risks associated with the Alertly project, along with mitigation strategies.
 
 ---
