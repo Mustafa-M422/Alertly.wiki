@@ -1,9 +1,9 @@
 # Meeting Minutes – January 21
 
 ## Meeting Information
-- **Date:** January 21
-- **Attendees:** Mostafa Mohamed, Ava Samimi
-- **Absent:** None
+- Date: January 21
+- Attendees: Mostafa Mohamed
+- Absent: None
 
 ## Agenda
 - Brainstorm project ideas
@@ -11,26 +11,26 @@
 - Discuss feasibility for a capstone project
 
 ## Discussion
-We discussed multiple project ideas and focused on problems related to everyday usability and recurring pain points. The discussion converged on the issue of forgotten subscriptions and recurring bills, especially among students and young professionals.
+I explored multiple project ideas and focused on problems related to everyday usability and recurring pain points. The discussion converged on the issue of forgotten subscriptions and recurring bills, especially among students and young professionals.
 
-We identified that many existing solutions are invasive (bank integrations) or overly complex. We agreed that a local-first, privacy-friendly subscription and bill reminder system would be a strong and realistic capstone project.
+I identified that many existing solutions are invasive (e.g., bank integrations) or overly complex. I concluded that a local-first, privacy-friendly subscription and bill reminder system would be a strong and realistic capstone project.
 
 ## Decisions
 - Project domain selected: subscription and bill tracking
 - Emphasis on privacy, transparency, and simplicity
-- Agreement to proceed with a web-based solution
+- Decision to proceed with a web-based solution
 
 ## Action Items
 - Draft initial project description
 - Review capstone requirements and grading scheme
 
------------
+
 # Meeting Minutes – January 23
 
 ## Meeting Information
-- **Date:** January 23
-- **Attendees:** Mostafa Mohamed, Ava Samimi
-- **Absent:** None
+- Date: January 23
+- Attendees: Mostafa Mohamed
+- Absent: None
 
 ## Agenda
 - Prepare project proposal
@@ -38,9 +38,9 @@ We identified that many existing solutions are invasive (bank integrations) or o
 - Define core features and scope
 
 ## Discussion
-We worked on refining the project proposal, including the problem statement, novelty, risks, and target users. We discussed how to clearly position the project as an engineering-focused system rather than a feature-heavy consumer app.
+I refined the project proposal, including the problem statement, novelty, risks, and target users. I focused on clearly positioning the project as an engineering-focused system rather than a feature-heavy consumer application.
 
-We agreed to include spending analytics, reminder logic, and a structured backend architecture. We also discussed how the project would demonstrate engineering practices such as testing, CI, logging, and documentation.
+I defined core functionalities such as spending analytics, reminder logic, and a structured backend architecture. I also ensured that the project would demonstrate engineering practices such as testing, CI, logging, and documentation.
 
 ## Decisions
 - Proposal structure finalized
@@ -50,13 +50,14 @@ We agreed to include spending analytics, reminder logic, and a structured backen
 ## Action Items
 - Submit proposal
 - Start planning system architecture
--------------------
+
+
 # Meeting Minutes – January 26
 
 ## Meeting Information
-- **Date:** January 26
-- **Attendees:** Mostafa Mohamed, Ava Samimi
-- **Absent:** None
+- Date: January 26
+- Attendees: Mostafa Mohamed
+- Absent: None
 
 ## Agenda
 - UI/UX planning
@@ -64,27 +65,27 @@ We agreed to include spending analytics, reminder logic, and a structured backen
 - Repository and tooling setup
 
 ## Discussion
-We divided responsibilities: Ava focused on UI/UX design using Figma, while Mostafa focused on backend planning and repository setup. We discussed the main screens (dashboard, subscriptions list, reminders, analytics).
+I planned the UI/UX flow and designed initial mockups using Figma. I defined the main screens, including the dashboard, subscriptions list, reminders, and analytics views.
 
-We created the GitHub repository and agreed on using GitHub Projects, Issues, and Wiki for project management and documentation.
+I created the GitHub repository and decided to use GitHub Projects, Issues, and Wiki for project management and documentation.
 
 ## Decisions
-- Figma chosen for UI mockups
-- GitHub selected as the main collaboration and tracking platform
+- Figma selected for UI mockups
+- GitHub selected as the main development and tracking platform
 - Backend-first development approach adopted
 
 ## Action Items
-- Continue Figma mockups
+- Continue refining Figma mockups
 - Initialize repository structure
 - Prepare backend setup plan
 
---------------
+
 # Meeting Minutes – January 29
 
 ## Meeting Information
-- **Date:** January 29
-- **Attendees:** Mostafa Mohamed, Ava Samimi
-- **Absent:** None
+- Date: January 29
+- Attendees: Mostafa Mohamed
+- Absent: None
 
 ## Agenda
 - Create GitHub Issues and milestones
@@ -92,13 +93,13 @@ We created the GitHub repository and agreed on using GitHub Projects, Issues, an
 - Align work with grading criteria
 
 ## Discussion
-We reviewed the grading scheme and mapped requirements to concrete artifacts such as issues, milestones, and wiki pages. We agreed to document decisions, risks, ethics, economics, and architecture explicitly in the Wiki.
+I reviewed the grading scheme and mapped course requirements to concrete artifacts such as GitHub issues, milestones, and Wiki pages. I documented technical decisions, risks, ethics, economics, and architecture explicitly in the Wiki.
 
-We created initial milestones and user stories, and structured the Wiki with sections for project summary, risks, legal/ethical issues, economics, budget, and personas.
+I created initial milestones and user stories and structured the Wiki with sections for project summary, risks, legal and ethical issues, economics, budget, and personas.
 
 ## Decisions
 - Wiki-first documentation approach adopted
-- Issues written using structured user story format
+- Issues written using a structured user story format
 - Milestones aligned with project phases
 
 ## Action Items
